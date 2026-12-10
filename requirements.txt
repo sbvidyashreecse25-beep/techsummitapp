@@ -1,0 +1,2 @@
+# Tech Summit Application
+# No external dependencies required
